@@ -6,7 +6,7 @@ on:
 
 jobs:
   composer:
-    uses: kawax/composer-workflow/.github/workflows/update.yml@c09dcdebb0bb078d7f4493c3854fa997c51b74c4 # v1
+    uses: kawax/composer-workflow/.github/workflows/update.yml@de49c0fd8ed8d78a96f6c5a821037f08f1c6b20c # v1
     secrets:
       token: ${{ secrets.GITHUB_TOKEN }}
     with:
